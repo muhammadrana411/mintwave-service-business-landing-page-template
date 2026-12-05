@@ -6,7 +6,7 @@ Use this guide to edit the appearance and sample content while keeping controls 
 
 Open the relevant HTML file in `dist/`. Most landing page content is in `index.html`. Search for the section IDs `examples`, `how-it-works`, `plans`, `comparison`, `testimonials`, and `faqs`, or for the visible sample text.
 
-The main landing page headings include short bracketed section labels, such as `(Portfolio section)`, to explain the content each section needs. Replace these cues with your own content when adapting a copy.
+The main landing page headings name their sections, such as `Portfolio section`, `Service benefits`, and `How it works`. Replace these headings with your own copy when adapting the template.
 
 Change text inside existing elements without removing their classes or IDs. For example:
 
