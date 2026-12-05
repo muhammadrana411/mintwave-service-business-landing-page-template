@@ -4,7 +4,7 @@
   display: flex;
   flex-direction: column;
   color: var(--white);
-  background: radial-gradient(ellipse at 50% 48%, #5551ac42, transparent 60%), var(--dark-gradient);
+  background: radial-gradient(ellipse at 50% 48%, #536eaa42, transparent 60%), var(--dark-gradient);
 }
 .error-header {
   display: flex;
@@ -14,7 +14,7 @@
   min-height: 90px;
   border-bottom: 1px solid #ffffff16;
 }
-.error-header-note { color: #b6bde0; font-size: 10px; font-weight: 650; letter-spacing: .16em; }
+.error-header-note { color: #b7c3df; font-size: 10px; font-weight: 650; letter-spacing: .16em; }
 .error-main {
   position: relative;
   flex: 1;
@@ -44,10 +44,10 @@
   align-items: center;
   gap: 9px;
   padding: 8px 14px;
-  border: 1px solid #b7a4ff40;
+  border: 1px solid #aec4f540;
   border-radius: 999px;
-  background: #6326f426;
-  color: #e6ddff;
+  background: #2454c626;
+  color: #e1e9fb;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: .12em;
@@ -63,18 +63,18 @@
   font-weight: 800;
   line-height: 1;
   letter-spacing: -.065em;
-  text-shadow: 0 14px 36px #0e113f30;
+  text-shadow: 0 14px 36px #0f1e3e30;
 }
 .error-zero { position: relative; color: var(--mint); }
 .error-zero svg { position: absolute; left: 50%; top: 53%; width: .25em; height: .25em; transform: translate(-41%, -50%); stroke: var(--mint); stroke-width: 1.5; }
 .error-main h1 { margin: 0; color: #fff; font-size: clamp(30px, 5vw, 46px); font-weight: 800; line-height: 1.15; letter-spacing: -.045em; }
 .error-main h1 em { color: var(--mint); }
-.error-description { margin-top: 18px; color: #cbd1ed; font-size: 15px; line-height: 1.8; }
+.error-description { margin-top: 18px; color: #ccd6ec; font-size: 15px; line-height: 1.8; }
 .error-button { margin-top: 28px; min-width: 190px; font-size: 14px; }
 .error-button svg { width: 18px; height: 18px; }
-.error-caption { margin-top: 15px; color: #a1aacf; font-size: 11px; }
-.error-footer { background: #10163845; padding: 15px 24px 23px; }
-.error-footer .sample-footer-copy { padding: 0; font-size: 12px; color: #b6bddc; }
+.error-caption { margin-top: 15px; color: #a2b0ce; font-size: 11px; }
+.error-footer { background: #111d3745; padding: 15px 24px 23px; }
+.error-footer .sample-footer-copy { padding: 0; font-size: 12px; color: #b7c2db; }
 @media (max-width: 600px) {
   .error-header { min-height: 76px; gap: 12px; }
   .error-header .template-name { max-width: 180px; font-size: 17px; }
