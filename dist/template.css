@@ -1,0 +1,85 @@
+/* Plain text identity for the reusable template. */
+.template-name {
+  display: inline-block;
+  max-width: 100%;
+  font: 700 20px/1.25 Inter, Arial, sans-serif;
+  letter-spacing: -.5px;
+  text-wrap: balance;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand .template-name { width: 230px; }
+.table-brand .template-name { color: #fff; font-size: 18px; }
+.package-brand.template-name { width: auto; font-size: 19px; }
+.privacy-header .template-name { font-size: 22px; }
+
+/* Placeholder glyphs keep the original icon positions and dimensions. */
+.feature-list li::before,
+.footer-promises li::before { content: "✓"; }
+
+@media (max-width: 760px) {
+  .brand .template-name { width: 175px; font-size: 17px; }
+  .privacy-header .template-name { font-size: 19px; }
+}
+
+/* All displayed controls are visual placeholders. */
+a, button:disabled, input:disabled, select:disabled, textarea:disabled, label { cursor: default; }
+button:disabled, input:disabled, select:disabled, textarea:disabled { opacity: 1; -webkit-text-fill-color: currentColor; }
+.faq-question { pointer-events: none; }
+[hidden] { display: none !important; }
+html { scroll-behavior: auto; }
+*, *::before, *::after { animation: none !important; }
+.sample-float { position: fixed; bottom: 24px; z-index: 800; display: grid; place-items: center; border: 1px solid #ffffff80; border-radius: 50%; color: #fff; box-shadow: 0 6px 24px #141d4e30; pointer-events: none; }
+.sample-float-right { right: 24px; width: 64px; height: 64px; background: #16c765; }
+.sample-float-left { left: 18px; width: 46px; height: 46px; background: var(--dark-gradient); color: var(--mint); }
+.sample-float svg { width: 28px; height: 28px; }
+@media (max-width: 480px) {
+  .sample-float { bottom: 16px; }
+  .sample-float-right { right: 16px; width: 58px; height: 58px; }
+  .sample-float-left { left: 12px; width: 44px; height: 44px; }
+}
+
+
+/* Decorative icons restore visual context without any runtime behavior. */
+.sample-float-right svg { width: 35px; height: 35px; fill: currentColor; stroke: none; }
+.sample-float-left svg { width: 24px; height: 24px; }
+.sample-float-left svg circle { fill: currentColor; stroke: none; }
+.play-icon { display: inline-flex; align-items: center; }
+.play-icon svg { width: 18px; height: 18px; }
+.faq-toggle-icon { display: inline-flex; flex: none; }
+.faq-toggle-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.testimonial { position: relative; }
+.testimonial-rating .stars { display: inline-flex; }
+.testimonial-rating .stars svg { width: 19px; height: 19px; fill: #ffad00; stroke: #ffad00; stroke-width: 1.2; }
+.testimonial-quote-icon { position: absolute; right: 24px; top: 23px; color: #6326f4; opacity: .24; }
+.testimonial-quote-icon svg { width: 24px; height: 24px; }
+.sample-whatsapp-popup { position: fixed; right: 24px; bottom: 104px; z-index: 800; width: 300px; max-width: calc(100vw - 32px); padding: 20px; border: 1px solid var(--border); border-radius: 20px; background: #fff; color: var(--ink); box-shadow: 0 12px 42px #141d4e26; pointer-events: none; }
+.sample-whatsapp-header { display: flex; align-items: center; gap: 10px; }
+.sample-whatsapp-header strong { font-size: 13px; line-height: 1.35; }
+.sample-whatsapp-avatar { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; background: #16c765; color: #fff; }
+.sample-whatsapp-avatar svg { width: 23px; height: 23px; fill: currentColor; stroke: none; }
+.sample-popup-close { margin-left: auto; align-self: flex-start; color: var(--muted); font-size: 22px; line-height: 1; }
+.sample-whatsapp-popup p { margin: 14px 0 16px; font-size: 13px; line-height: 1.6; }
+.sample-whatsapp-cta { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; border-radius: 999px; background: var(--mint); color: var(--ink); font-size: 13px; font-weight: 750; }
+.sample-whatsapp-cta svg { width: 20px; height: 20px; fill: currentColor; stroke: none; }
+.site-footer .sample-footer-copy { margin: 0; padding-top: 12px; text-align: center; font-size: 13px; line-height: 1.5; }
+@media (max-width: 480px) {
+  .sample-whatsapp-popup { right: 16px; bottom: 90px; width: 258px; padding: 16px; border-radius: 17px; }
+  .sample-whatsapp-header strong { font-size: 12px; }
+  .sample-whatsapp-popup p { font-size: 12px; margin-block: 12px; }
+  .site-footer .sample-footer-copy { padding-inline: 60px; }
+}
+
+
+/* The descriptive template name stays compact in headers and preview cards. */
+.template-wordmark { display: block; }
+.template-descriptor { display: block; margin-top: 4px; font: 500 10px/1.4 Inter, Arial, sans-serif; letter-spacing: 0; }
+.sample-whatsapp-header strong { min-width: 0; }
+.sample-whatsapp-header .template-descriptor { font-size: 9px; }
+@media (max-width: 760px) {
+  .brand .template-descriptor, .error-header .template-descriptor { font-size: 9px; }
+}

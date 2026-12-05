@@ -1,0 +1,10 @@
+{
+  "name": "mintwave-service-business-landing-page-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mintwave — Service Business Landing Page Template — presentation-only HTML, CSS and JavaScript.",
+  "scripts": {
+    "start": "node scripts/preview.mjs",
+    "check": "node --check dist/script.js && node --check scripts/preview.mjs"
+  }
+}
