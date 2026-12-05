@@ -83,16 +83,3 @@ html { scroll-behavior: auto; }
 @media (max-width: 760px) {
   .brand .template-descriptor, .error-header .template-descriptor { font-size: 9px; }
 }
-
-/* Short content cues for the main landing page sections. */
-.section-context {
-  display: block;
-  margin-top: 10px;
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: 0;
-}
-.hero .section-context,
-.final-cta .section-context { color: var(--on-dark-muted); }
