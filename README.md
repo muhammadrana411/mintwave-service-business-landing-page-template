@@ -1,6 +1,6 @@
 # Mintwave — Service Business Landing Page Template
 
-A responsive, presentation-only landing page template built with plain HTML and CSS, local fonts, and placeholder SVG images. Mintwave pairs a navy and purple theme with mint accents for service business layouts.
+A responsive, presentation-only landing page template built with plain HTML and CSS, local fonts, and placeholder SVG images. Mintwave pairs a cobalt blue theme with lemon yellow accents for service business layouts.
 
 **This is a visual template. All links, buttons, form fields, and other controls are intentionally inactive.** It contains no email service, payment gateway, admin dashboard, database, spreadsheet integration, analytics, tracking, cookies, or browser storage. The public JavaScript file contains a comment only.
 

@@ -6,6 +6,8 @@ Use this guide to edit the appearance and sample content while keeping controls 
 
 Open the relevant HTML file in `dist/`. Most landing page content is in `index.html`. Search for the section IDs `examples`, `how-it-works`, `plans`, `comparison`, `testimonials`, and `faqs`, or for the visible sample text.
 
+The main landing page headings include short bracketed section labels, such as `(Portfolio section)`, to explain the content each section needs. Replace these cues with your own content when adapting a copy.
+
 Change text inside existing elements without removing their classes or IDs. For example:
 
 ```html
@@ -53,14 +55,14 @@ Start with the `:root` variables near the top of `dist/styles.css`:
 
 ```css
 :root {
-  --ink: #101331;
-  --muted: #353B60;
-  --purple: #6326F4;
-  --mint: #60FFB0;
-  --border: #DDE2F0;
+  --ink: #202635;
+  --muted: #535f73;
+  --purple: #2454c6;
+  --mint: #f4eb62;
+  --border: #dfe5f1;
   --white: #FFFFFF;
-  --gradient-start: #141D4E;
-  --gradient-end: #3B3C9A;
+  --gradient-start: #153caa;
+  --gradient-end: #2862d8;
   --radius: 20px;
 }
 ```

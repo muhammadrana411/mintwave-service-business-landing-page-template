@@ -1,39 +1,39 @@
-/* Template forms: existing brand navy, mint, Inter and calm white surfaces. */
+/* Template forms: cobalt, lemon, Inter and clean white surfaces. */
 .form-page { background:#f5f7fb; color:var(--ink); }
 .form-page .order-header .container { justify-content:space-between; gap:20px; }
-.form-header-note { color:#dce3ff; font-size:12px; font-weight:550; }
+.form-header-note { color:#e0e8fb; font-size:12px; font-weight:550; }
 .form-page .order-main { max-width:1060px; margin-top:34px; }
 .form-page .onboarding-main { max-width:860px; }
 .form-page .order-steps { margin-bottom:28px; gap:8px 18px; }
-.form-page .order-steps [aria-current] { color:#171c59; }
+.form-page .order-steps [aria-current] { color:#192c57; }
 .form-eyebrow,.form-section-label { font-size:10px; font-weight:800; letter-spacing:.14em; }
-.form-eyebrow { margin:0 0 12px; color:#383f6e; }
-.form-page .order-main h1 { color:#141d4e; }
-.form-page .order-main h1 em { color:#383f80; }
+.form-eyebrow { margin:0 0 12px; color:#39496d; }
+.form-page .order-main h1 { color:#153caa; }
+.form-page .order-main h1 em { color:#3a4f7e; }
 .form-page .order-intro { margin:0 0 28px; max-width:540px; line-height:1.65; }
-.form-page .order-card { border-color:#e0e5ef; border-radius:22px; box-shadow:0 12px 35px #141d4e06; }
-.form-section-label { display:block; color:#555d82; margin-bottom:12px; }
-.form-page .order-card h2 { color:#141d4e; line-height:1.25; }
+.form-page .order-card { border-color:#e0e5ef; border-radius:22px; box-shadow:0 12px 35px #153caa06; }
+.form-section-label { display:block; color:#566381; margin-bottom:12px; }
+.form-page .order-card h2 { color:#153caa; line-height:1.25; }
 .form-page .order-note { line-height:1.65; }
-.form-page .button-mint { background:var(--mint); color:#101331; box-shadow:none; }
-.form-page .button-mint:hover { background:#80ffbf; }
-.form-page .button-outline { border-color:#ccd3e5; color:#141d4e; }
-.form-page input:focus-visible,.form-page textarea:focus-visible,.form-page button:focus-visible,.form-page a:focus-visible { outline:3px solid #6326f4; outline-offset:3px; }
-.form-test-note { padding:14px 16px; border:1px solid #c8eadb; border-radius:12px; background:#effbf5; color:#284b40; font-size:12px; line-height:1.7; margin-top:20px; }
-.form-summary { background:linear-gradient(150deg,#fff,#f9faff); }
-.form-page .order-summary .order-total { background:#e2ffef; color:#141d4e; }
+.form-page .button-mint { background:var(--mint); color:#202635; box-shadow:none; }
+.form-page .button-mint:hover { background:#f5f18a; }
+.form-page .button-outline { border-color:#cdd4e4; color:#153caa; }
+.form-page input:focus-visible,.form-page textarea:focus-visible,.form-page button:focus-visible,.form-page a:focus-visible { outline:3px solid #2454c6; outline-offset:3px; }
+.form-test-note { padding:14px 16px; border:1px solid #e8e7ca; border-radius:12px; background:#fafaf0; color:#49482a; font-size:12px; line-height:1.7; margin-top:20px; }
+.form-summary { background:linear-gradient(150deg,#fff,#fcfdff); }
+.form-page .order-summary .order-total { background:#fdfce4; color:#153caa; }
 .form-page .order-choice { align-items:flex-start; line-height:1.5; }
-.form-page .order-choice input { margin-top:4px; accent-color:#171c59; }
-.form-page .order-field { gap:8px; color:#252c54; }
+.form-page .order-choice input { margin-top:4px; accent-color:#192c57; }
+.form-page .order-field { gap:8px; color:#263453; }
 .form-page .order-field input,.form-page .order-field textarea { background:#f7f9fc; border-color:#dfe4ee; border-radius:10px; }
-.form-page .order-field input::file-selector-button { background:#e9ecf7; color:#171c59; padding:7px 10px; border-radius:6px; }
+.form-page .order-field input::file-selector-button { background:#e9edf7; color:#192c57; padding:7px 10px; border-radius:6px; }
 .form-page .order-fields { padding-top:26px; gap:20px; }
 .form-page .order-fields h2 { display:flex; align-items:center; gap:12px; margin-bottom:2px; font-size:21px; }
-.form-section-number { display:inline-grid; place-items:center; flex:none; width:30px; height:30px; border-radius:9px; background:#171c59; color:var(--mint); font-size:12px; letter-spacing:0; }
+.form-section-number { display:inline-grid; place-items:center; flex:none; width:30px; height:30px; border-radius:9px; background:#192c57; color:var(--mint); font-size:12px; letter-spacing:0; }
 .form-page .order-choices { gap:12px; }
 .form-page .onboarding-main .order-form > .button { justify-self:start; min-width:240px; }
-.form-onboarding-note { padding:16px 20px; border-radius:12px; border:1px solid #dfe5ed; background:#fff; }
-.form-complete-icon { width:58px; height:58px; display:grid; place-items:center; margin-bottom:20px; border-radius:50%; background:#dfffed; color:#171c59; }
+.form-onboarding-note { padding:16px 20px; border-radius:12px; border:1px solid #dfe3ed; background:#fff; }
+.form-complete-icon { width:58px; height:58px; display:grid; place-items:center; margin-bottom:20px; border-radius:50%; background:#fdfce1; color:#192c57; }
 .form-complete-icon svg { width:28px; height:28px; fill:none; stroke:currentColor; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; }
 @media(max-width:650px) {
   .form-header-note { display:none; }
