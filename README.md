@@ -4,6 +4,14 @@ A responsive, presentation-only landing page template built with plain HTML and 
 
 **This is a visual template. All links, buttons, form fields, and other controls are intentionally inactive.** It contains no email service, payment gateway, admin dashboard, database, spreadsheet integration, analytics, tracking, cookies, or browser storage. The public JavaScript file contains a comment only.
 
+## Explore Mintwave
+
+- [Showcase](https://muhammadrana411.github.io/mintwave-service-business-landing-page-template/)
+- [Live preview](https://muhammadrana411.github.io/mintwave-service-business-landing-page-template/preview/)
+- [Download the template ZIP](https://github.com/muhammadrana411/mintwave-service-business-landing-page-template/releases/latest/download/mintwave-template.zip)
+
+The showcase has working preview and download links. The template pages themselves remain inactive. The downloadable ZIP contains the template and guides, without the showcase or Git history.
+
 ## Included designs
 
 - Landing page with a hero, project previews, benefits, process steps, pricing, comparison, testimonials, FAQs, and closing CTA.
@@ -47,7 +55,7 @@ Start with [CUSTOMIZATION.md](CUSTOMIZATION.md) for content, image, color, font,
 - `dist/assets/`: local fonts and placeholder images.
 - `dist/script.js`: comment-only placeholder; keep it empty of executable code.
 
-Keep edits presentation-only unless functionality is explicitly requested. No hosting or deployment configuration is included. The pages contain `noindex,nofollow` metadata and `robots.txt` disallows crawling; these are indexing preferences, not access protection.
+Keep template edits presentation-only unless functionality is explicitly requested. Showcase source is in `showcase/`; the published static site is on the separate `gh-pages` branch. No deployment configuration is included in the template files. The pages contain `noindex,nofollow` metadata and `robots.txt` disallows crawling; these are indexing preferences, not access protection.
 
 ## Font license
 
